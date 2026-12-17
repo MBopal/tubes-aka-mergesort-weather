@@ -316,7 +316,7 @@ def _summary_stats(daily: dict, hourly: dict) -> list[str]:
         ]
         if cops:
             lines.append(
-                f"- **Estimasi median c_op (`n >= 100`, skenario `acak`, {algo}):** "
+                f"- **Estimasi median c_op Data Per Jam (`n >= 100`, skenario `acak`, {algo}):** "
                 f"`{statistics.median(cops):.1f} ns/perbandingan`."
             )
     return lines

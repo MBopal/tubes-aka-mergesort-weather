@@ -65,8 +65,8 @@ Batas teoretis eksak worst case top-down: $n\lceil\log_2 n\rceil - 2^{\lceil\log
 - **Data Harian (`n = 4.018`, rekursif):** skenario `naik` menghemat **44.5%** operasi dasar dan **61.7%** waktu dibanding `acak`.
 - **Data Per Jam (`n = 50.000`, iteratif):** skenario `naik` menghemat **43.5%** operasi dasar dan **29.8%** waktu dibanding `acak`.
 - **Data Per Jam (`n = 50.000`, rekursif):** skenario `naik` menghemat **46.7%** operasi dasar dan **24.3%** waktu dibanding `acak`.
-- **Estimasi median c_op (`n >= 100`, skenario `acak`, iteratif):** `175.6 ns/perbandingan`.
-- **Estimasi median c_op (`n >= 100`, skenario `acak`, rekursif):** `180.9 ns/perbandingan`.
+- **Estimasi median c_op Data Per Jam (`n >= 100`, skenario `acak`, iteratif):** `175.6 ns/perbandingan`.
+- **Estimasi median c_op Data Per Jam (`n >= 100`, skenario `acak`, rekursif):** `180.9 ns/perbandingan`.
 
 ## Contoh Stability pada Data Suhu Harian
 
